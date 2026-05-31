@@ -1,59 +1,141 @@
-# Tasksync
+# TaskSync - Aplicación de Gestión de Tareas
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.13.
+## Descripción
 
-## Development server
+TaskSync es una aplicación web desarrollada con Angular que permite a los usuarios registrarse, iniciar sesión, administrar su perfil y gestionar tareas personales. La aplicación fue desarrollada como parte de una actividad académica enfocada en el uso de componentes, servicios, formularios reactivos, data binding y enrutamiento.
 
-To start a local development server, run:
+## Características
+
+### Autenticación
+
+* Registro de usuarios.
+* Inicio de sesión.
+* Gestión básica de perfil.
+* Almacenamiento local mediante LocalStorage.
+
+### Gestión de Tareas
+
+* Crear nuevas tareas.
+* Marcar tareas como completadas.
+* Eliminar tareas.
+* Diferenciación visual entre tareas pendientes y completadas.
+
+### Interfaz
+
+* Diseño responsivo utilizando Bootstrap.
+* Navegación entre pantallas mediante Angular Router.
+* Formularios reactivos para el registro de usuarios.
+* Componentes reutilizables.
+
+## Tecnologías Utilizadas
+
+* Angular
+* TypeScript
+* HTML5
+* CSS3
+* Bootstrap
+* LocalStorage
+
+## Estructura del Proyecto
+
+```text
+src/
+└── app/
+    ├── components/
+    │   ├── login/
+    │   ├── register/
+    │   ├── profile/
+    │   ├── task-list/
+    │   ├── active-tasks/
+    │   └── completed-tasks/
+    │
+    ├── services/
+    │   ├── auth.ts
+    │   └── task.ts
+    │
+    ├── app.routes.ts
+    ├── app.config.ts
+    ├── app.ts
+    └── app.html
+```
+
+## Instalación
+
+Clonar el repositorio:
+
+```bash
+git clone URL_DEL_REPOSITORIO
+```
+
+Entrar al proyecto:
+
+```bash
+cd tasksync
+```
+
+Instalar dependencias:
+
+```bash
+npm install
+```
+
+Ejecutar la aplicación:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Abrir en el navegador:
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```text
+http://localhost:4200
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Flujo de Uso
 
-```bash
-ng generate --help
-```
+1. Registrar un usuario.
+2. Iniciar sesión con las credenciales registradas.
+3. Acceder a la lista de tareas.
+4. Agregar nuevas tareas.
+5. Marcar tareas como completadas.
+6. Eliminar tareas cuando sea necesario.
+7. Consultar la información del perfil.
 
-## Building
+## Funcionalidades Implementadas
 
-To build the project run:
+### Componentes
 
-```bash
-ng build
-```
+* Login
+* Register
+* Profile
+* Task List
+* Active Tasks
+* Completed Tasks
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+### Servicios
 
-## Running unit tests
+* AuthService
+* TaskService
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+### Angular
 
-```bash
-ng test
-```
+* Data Binding
+* Directivas estructurales (*ngFor, *ngIf)
+* Formularios Reactivos
+* Servicios
+* Enrutamiento
+* Componentes Standalone
 
-## Running end-to-end tests
+## Capturas de Pantalla
 
-For end-to-end (e2e) testing, run:
+Se incluyen evidencias de:
 
-```bash
-ng e2e
-```
+* Pantalla de inicio de sesión.
+* Pantalla de registro.
+* Lista de tareas.
+* Tareas completadas.
+* Perfil del usuario.
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## Autor
 
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Wendolyn A. Moran

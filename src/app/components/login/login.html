@@ -1,0 +1,51 @@
+<div class="container mt-5">
+
+  <div class="row justify-content-center">
+
+    <div class="col-md-4">
+
+      <div class="card shadow">
+
+        <div class="card-body">
+
+          <h2 class="text-center mb-4">
+            Iniciar Sesión
+          </h2>
+
+          <input
+            class="form-control mb-3"
+            type="email"
+            placeholder="Correo"
+            [(ngModel)]="email">
+
+          <input
+            class="form-control mb-3"
+            type="password"
+            placeholder="Contraseña"
+            [(ngModel)]="password">
+
+          <button
+            class="btn btn-primary w-100"
+            (click)="login()">
+
+            Entrar
+
+          </button>
+
+          <div class="text-center mt-3">
+
+            <a routerLink="/register">
+              Crear cuenta
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
